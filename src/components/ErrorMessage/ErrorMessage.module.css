@@ -1,0 +1,38 @@
+.error {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: #ffebe9;
+  border: 1px solid #ff8182;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 100%;
+  animation: shake 0.3s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  75% { transform: translateX(5px); }
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff;
+  background-color: #cf222e;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.message {
+  margin: 0;
+  font-size: 14px;
+  color: #cf222e;
+}
